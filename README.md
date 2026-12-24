@@ -8,6 +8,12 @@
 [![GitHub](https://img.shields.io/badge/GitHub-kalyan870-181717?style=for-the-badge&logo=github)](https://github.com/kalyan870)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Saragadam%20Kalyan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saragadamkalyan/)
 
+## Live preview
+
+![Live screenshot of KalyanHub](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyanhub.netlify.app)
+
 ## About Kalyan
 
 **Saragadam Kalyan** is a Computer Science student and aspiring AI Engineer based in the Greater Visakhapatnam Area. His work turns ideas into practical AI applications across Generative AI, LLM applications, AI agents, Python, APIs, computer vision, analytics, and full-stack development.
