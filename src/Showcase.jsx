@@ -11,13 +11,13 @@ const media = [
   ['Conference stage presentation · 10 min', 'Full-length introduction and project walkthrough.', 'Kalyan_Conference_Stage_Presentation_10min_Edit.mp4', 'MP4'],
   ['Conference stage presentation · 3 min', 'Short conference cut of the portfolio and project story.', 'Kalyan_Conference_Stage_Presentation_3min_Edit.mp4', 'MP4'],
   ['Conference stage presentation · 1 min', 'One-minute highlight cut.', 'Kalyan_Conference_Stage_Presentation_1min_Edit.mp4', 'MP4'],
-  ['53-repository architecture film', 'Walkthrough of the GitHub repository collection.', 'Kalyan_All_53_Repo_Architecture_Conference_Edit.mp4', 'MP4'],
+  ['Historical 53-repository architecture film', 'Archive walkthrough from the earlier 53-repository collection.', 'Kalyan_All_53_Repo_Architecture_Conference_Edit.mp4', 'MP4'],
   ['GitHub and LinkedIn portfolio film', 'Long-form profile and project walkthrough.', 'Kalyan_Full_LinkedIn_GitHub_Portfolio_Film_Conference_Edit.mp4', 'MP4'],
 ];
 
 const documents = [
-  ['53-repository architecture guide', 'PDF reference for the repository architecture and tools.', 'Kalyan_All_53_Repo_Architecture_Tools.pdf', 'PDF'],
-  ['53-repository architecture slides', 'Editable architecture and tools presentation.', 'Kalyan_All_53_Repo_Architecture_Tools.pptx', 'PPTX'],
+  ['Historical 53-repository architecture guide', 'PDF reference for the earlier 53-repository snapshot.', 'Kalyan_All_53_Repo_Architecture_Tools.pdf', 'PDF'],
+  ['Historical 53-repository architecture slides', 'Editable architecture and tools presentation for the earlier snapshot.', 'Kalyan_All_53_Repo_Architecture_Tools.pptx', 'PPTX'],
   ['GitHub and LinkedIn portfolio', 'Combined visual profile and project overview.', 'Kalyan_GitHub_LinkedIn_Portfolio_Combined.pdf', 'PDF'],
   ['GitHub and LinkedIn slides', 'Editable version of the combined portfolio presentation.', 'Kalyan_GitHub_LinkedIn_Portfolio_Combined.pptx', 'PPTX'],
   ['LinkedIn profile overview', 'Visual overview of the professional profile.', 'Kalyan_LinkedIn_Profile_Overview_Visual_Enhanced.pdf', 'PDF'],
@@ -31,7 +31,7 @@ function Showcase({ projects = [] }) {
     <header className="showcase-intro">
       <div><span className="eyebrow">SARAGADAM KALYAN · AI & FULL-STACK DEVELOPER</span><h1>Building useful AI and full-stack products.</h1><p>B.Tech CSE student at Vignan’s Institute of Information Technology · Class of 2028. I build with Python, FastAPI, React, Generative AI, RAG, and AI agents, and I’m seeking AI/ML or software engineering internships.</p>
         <div className="showcase-actions"><a className="primary-button" href="https://github.com/kalyan870" target="_blank" rel="noreferrer">Explore GitHub ↗</a><a href="https://www.linkedin.com/in/saragadamkalyan/" target="_blank" rel="noreferrer">LinkedIn profile ↗</a></div>
-      </div><div className="showcase-count"><strong>{projects.length || '—'}</strong><span>public repositories in the live GitHub archive</span><a href="#showcase-projects">Browse featured projects ↓</a></div>
+      </div><div className="showcase-count"><strong>{projects.length || '—'}</strong><span>featured projects in this portfolio view</span><a href="#showcase-projects">Browse featured projects ↓</a></div>
     </header>
     <section className="showcase-skills" aria-label="Core skills"><span>CORE SKILLS</span><div>{['Python', 'FastAPI', 'React', 'TypeScript', 'Generative AI', 'RAG', 'AI Agents', 'Docker'].map(skill => <span key={skill}>{skill}</span>)}</div></section>
 

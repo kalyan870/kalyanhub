@@ -67,15 +67,15 @@ Builds and publishes AI and web projects, with source repositories and live demo
 | --- | --- | --- |
 | **AI Internship — Face Recognition (PCA + ANN)** | Python and Streamlit face-recognition application built during an AI internship using PCA and an artificial neural network. | [GitHub](https://github.com/kalyan870/FaceRecognition-PCA-ANN) |
 | **AI Resume + Job Matcher** | Extracts skills, scores candidates, matches roles, and identifies skill gaps. | [GitHub](https://github.com/kalyan870/AI-Resume-Job-Matcher-System) · [Demo](https://resume-insight-ai.netlify.app/) |
-| **FactGuard AI** | AI-assisted claim verification presented as clear results. | [GitHub](https://github.com/kalyan870/FactGuard-AI-Assisted-Claim-Verification) · [Demo](https://www.onspace.ai/ai-app-builder/9b42x5) |
+| **AURA AI Receptionist** | Multimodal front-desk and visitor-management application. | [GitHub](https://github.com/kalyan870/aura-ai-receptionist) · [Live demo](https://aura-ai-receptionist-black.vercel.app) |
 | **AI Projects Collection** | Browser Agent, Codebase Analyst, Multimodal Video QA, Alignment Lab, and Local AI Voice Assistant. | [GitHub](https://github.com/kalyan870/ai-projects) · [Demo](https://browser-agent-khaki.vercel.app/) |
 | **RAG Knowledge Search** | Enterprise document Q&A with hybrid search, reranking, vector databases, and evaluation. | [GitHub](https://github.com/kalyan870/rag-system) · [Demo](https://production-rag-application.vercel.app/) |
 | **Vision Caption API** | Image recognition API with automatic captioning, result history, docs, and monitoring. | [GitHub](https://github.com/kalyan870/Image-Recognition-API-with-Auto-Captioning) |
-| **AI Automation Agent** | Multi-step workflow automation with intelligent tool and data integration. | [GitHub](https://github.com/kalyan870/AI-Automation-Agent) · [Demo](https://ai-automation-agent-phi.vercel.app/) |
+| **AI Automation Agent** | Interactive workflow automation demo with local-only previews; external integrations are not connected. | [GitHub](https://github.com/kalyan870/AI-Automation-Agent) · [Demo](https://ai-automation-agent-phi.vercel.app/) |
 | **Customer Feedback Analyzer** | Sentiment, trend, and actionable insight dashboard for customer reviews. | [GitHub](https://github.com/kalyan870/Customer-Feedback-Analyzer) |
-| **Real-time Multimodal AI** | RAG, semantic search, voice, text, and image processing for live interactions. | [GitHub](https://github.com/kalyan870/realtime-multimodal-app) · [Demo](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/) |
+| **Real-time Multimodal AI** | RAG, semantic search, voice, text, and image input in a multimodal assistant prototype. | [GitHub](https://github.com/kalyan870/realtime-multimodal-app) · Hosted demo currently unavailable |
 | **Monitoring & Observability** | Log analysis, metrics tracking, anomaly detection, and AI observability workflows. | [GitHub](https://github.com/kalyan870/monitoring-observability) · [Demo](https://monitoring-observability.vercel.app/) |
-| **Local SLM Ollama Lab** | Benchmarks Qwen, Mistral, Llama, Phi, and Gemma for latency and offline readiness. | [GitHub](https://github.com/kalyan870/local-slm-ollama-lab-) |
+| **Local SLM Ollama Lab** | Benchmarks Qwen, Mistral, Llama, Phi, and Gemma for latency and offline readiness. | [GitHub](https://github.com/kalyan870/local-slm-ollama-lab-showcase) |
 | **Face Emotion Recognition** | Real-time emotion recognition using MediaPipe Face Landmarker and webcam processing. | [GitHub](https://github.com/kalyan870/face-emotion) |
 | **Smart Inventory Forecasting** | Predictive demand insights, stock planning, and inventory analytics. | [GitHub](https://github.com/kalyan870/Smart-Inventory-Forecasting) |
 | **AI Resume Assistant** | ATS-friendly resume improvement and skill recommendations. | [GitHub](https://github.com/kalyan870/GEN-AI-RESUME-ASSISTANT) |
