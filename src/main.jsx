@@ -158,6 +158,7 @@ function App() {
   const [active, setActive] = useState('Showcase');
   const [posts, setPosts] = useState(initialPosts);
   const [projectItems, setProjectItems] = useState(projects);
+  const [publicRepositoryCount, setPublicRepositoryCount] = useState(null);
   const [githubUpdates, setGithubUpdates] = useState([]);
   const [githubCertificates, setGithubCertificates] = useState([]);
   const [githubSync, setGithubSync] = useState({ status: 'idle', syncedAt: null });
@@ -194,6 +195,7 @@ function App() {
       if (!repoResponse.ok) throw new Error(`GitHub API returned ${repoResponse.status}`);
       const repositories = await repoResponse.json();
       if (!Array.isArray(repositories)) throw new Error('GitHub returned an unexpected project list');
+      setPublicRepositoryCount(repositories.length);
       setProjectItems(mergeGithubProjects(repositories));
       if (activityResponse.ok) {
         const events = await activityResponse.json();
@@ -238,7 +240,7 @@ function App() {
       {active === 'Posts' && <Posts posts={filteredPosts} githubUpdates={githubUpdates} setModal={setModal} notify={notify} savedPosts={savedPosts} likedPosts={likedPosts} toggleSave={toggleSave} toggleLike={toggleLike} onOpen={setSelectedPost} />}
       {active === 'Saved' && <Saved posts={posts.filter(p => savedPosts.includes(p.id))} setActive={setActive} notify={notify} savedPosts={savedPosts} likedPosts={likedPosts} toggleSave={toggleSave} toggleLike={toggleLike} onOpen={setSelectedPost} />}
       {active === 'Projects' && <Projects projects={projectItems} githubSync={githubSync} onRefresh={() => syncGithubProjects(true)} notify={notify} setSelectedProject={setSelectedProject} />}
-      {active === 'Showcase' && <Showcase projects={projectItems} />}
+      {active === 'Showcase' && <Showcase projects={projectItems} publicRepositoryCount={publicRepositoryCount} />}
       {active === 'Courses' && <Courses notify={notify} setSelectedCourse={setSelectedCourse} />}
       {active === 'Certificates' && <Certificates items={[...certificates, ...githubCertificates]} setModal={setModal} notify={notify} onOpen={setSelectedCertificate} />}
       {active === 'Profile' && <Profile setModal={setModal} notify={notify} />}

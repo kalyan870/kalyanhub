@@ -25,13 +25,13 @@ const documents = [
 
 const assetUrl = (filename) => `https://github.com/kalyan870/kalyanhub/releases/download/kalyanhub-showcase-2026-11/${encodeURIComponent(filename)}`;
 
-function Showcase({ projects = [] }) {
+function Showcase({ projects = [], publicRepositoryCount = null }) {
   const featured = projects.slice(0, 6);
   return <section className="page showcase-page">
     <header className="showcase-intro">
       <div><span className="eyebrow">SARAGADAM KALYAN · AI & FULL-STACK DEVELOPER</span><h1>Building useful AI and full-stack products.</h1><p>B.Tech CSE student at Vignan’s Institute of Information Technology · Class of 2028. I build with Python, FastAPI, React, Generative AI, RAG, and AI agents, and I’m seeking AI/ML or software engineering internships.</p>
         <div className="showcase-actions"><a className="primary-button" href="https://github.com/kalyan870" target="_blank" rel="noreferrer">Explore GitHub ↗</a><a href="https://www.linkedin.com/in/saragadamkalyan/" target="_blank" rel="noreferrer">LinkedIn profile ↗</a></div>
-      </div><div className="showcase-count"><strong>{projects.length || '—'}</strong><span>featured projects in this portfolio view</span><a href="#showcase-projects">Browse featured projects ↓</a></div>
+      </div><div className="showcase-count"><strong>{publicRepositoryCount ?? '—'}</strong><span>public repositories in the GitHub archive</span><a href="#showcase-projects">Browse featured projects ↓</a></div>
     </header>
     <section className="showcase-skills" aria-label="Core skills"><span>CORE SKILLS</span><div>{['Python', 'FastAPI', 'React', 'TypeScript', 'Generative AI', 'RAG', 'AI Agents', 'Docker'].map(skill => <span key={skill}>{skill}</span>)}</div></section>
 
