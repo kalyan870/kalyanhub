@@ -1,5 +1,13 @@
 # KalyanHub
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyanhub.netlify.app)
+
+🌐 **Live App:** [https://kalyanhub.netlify.app](https://kalyanhub.netlify.app)
+
+<!-- live-demo:end -->
+
+
 ![KalyanHub](https://capsule-render.vercel.app/api?type=waving&color=0:14213d,100:f26b38&height=180&section=header&text=KalyanHub&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
 > A personal learning, AI engineering, and portfolio hub for Saragadam Kalyan — built to learn in public, ship practical systems, and document the journey.
